@@ -105,18 +105,23 @@ This makes the system more suitable for real classroom conditions where students
 ## Key Features
 
 ### AI-Based Student Identification
+
 The system is designed to identify enrolled students from the classroom camera feed using computer vision.
 
 ### Continuous Presence Verification
+
 Presence is evaluated throughout the lecture rather than relying on one moment of face detection.
 
 ### Configurable Attendance Threshold
+
 Institutions can define a minimum presence requirement, such as **75–80% of the lecture**.
 
 ### Automated Attendance
+
 Students meeting the configured threshold can be automatically marked present.
 
 ### Mobile-First Faculty Experience
+
 Faculty can access attendance information through a mobile-friendly interface.
 
 The dashboard is intended to provide:
@@ -276,41 +281,6 @@ The project will treat privacy and responsible AI as part of the architecture, n
 │  Status • Records • Reports  │
 └──────────────────────────────┘
 ```
-
----
-
-## Prototype Roadmap
-
-### Phase 1 — Foundation
-
-- Project architecture
-- Student enrollment model
-- Camera/video input
-- Basic database design
-
-### Phase 2 — AI Presence Engine
-
-- Face detection
-- Student identification
-- Presence tracking
-- Presence score calculation
-- Threshold-based attendance logic
-
-### Phase 3 — Faculty Dashboard
-
-- Mobile-friendly interface
-- Live classroom status
-- Student attendance records
-- Attendance history
-- Reports
-
-### Phase 4 — Integration & Testing
-
-- End-to-end integration
-- Accuracy testing
-- Different classroom conditions
-- Performance testing
-- Privacy and security validation
 
 ---
 
